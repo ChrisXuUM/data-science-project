@@ -1,0 +1,6 @@
+# Keep raw third-party CSVs and local environments out of the public repo
+data/*.csv
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/

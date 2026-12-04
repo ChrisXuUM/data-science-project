@@ -1,0 +1,4 @@
+season,rows,missing,duplicate,invalid_dates,non_epl_rows,invalid_counts,result_mismatch,sot_gt_shots,goals_gt_sot
+2023-24,380,0,0,0,0,0,0,0,3
+2024-25,380,0,0,0,0,0,0,0,2
+2025-26,380,0,0,0,0,0,0,0,2

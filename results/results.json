@@ -1,0 +1,245 @@
+{
+  "season_summary": [
+    {
+      "season": "2023-24",
+      "matches": 380,
+      "home_wins": 175,
+      "draws": 82,
+      "away_wins": 123,
+      "home_win_pct": 46.05263157894737,
+      "draw_pct": 21.57894736842105,
+      "away_win_pct": 32.36842105263158,
+      "gap_pp": 13.68421052631579,
+      "home_goals_total": 684,
+      "away_goals_total": 562,
+      "home_shots_total": 5853,
+      "away_shots_total": 4629,
+      "home_goals_per_match": 1.8,
+      "away_goals_per_match": 1.4789473684210526,
+      "home_goals_per_100_shots": 11.68631471040492,
+      "away_goals_per_100_shots": 12.140851155757183
+    },
+    {
+      "season": "2024-25",
+      "matches": 380,
+      "home_wins": 155,
+      "draws": 93,
+      "away_wins": 132,
+      "home_win_pct": 40.78947368421053,
+      "draw_pct": 24.473684210526315,
+      "away_win_pct": 34.73684210526316,
+      "gap_pp": 6.052631578947368,
+      "home_goals_total": 575,
+      "away_goals_total": 540,
+      "home_shots_total": 5226,
+      "away_shots_total": 4623,
+      "home_goals_per_match": 1.513157894736842,
+      "away_goals_per_match": 1.4210526315789473,
+      "home_goals_per_100_shots": 11.002678913126674,
+      "away_goals_per_100_shots": 11.680726800778714
+    },
+    {
+      "season": "2025-26",
+      "matches": 380,
+      "home_wins": 162,
+      "draws": 104,
+      "away_wins": 114,
+      "home_win_pct": 42.63157894736842,
+      "draw_pct": 27.36842105263158,
+      "away_win_pct": 30.0,
+      "gap_pp": 12.631578947368421,
+      "home_goals_total": 580,
+      "away_goals_total": 465,
+      "home_shots_total": 5259,
+      "away_shots_total": 4240,
+      "home_goals_per_match": 1.5263157894736843,
+      "away_goals_per_match": 1.2236842105263157,
+      "home_goals_per_100_shots": 11.028712683019586,
+      "away_goals_per_100_shots": 10.966981132075471
+    }
+  ],
+  "overall": {
+    "matches": 1140,
+    "home_wins": 492,
+    "draws": 279,
+    "away_wins": 369
+  },
+  "shooting_summary": {
+    "n": 2280,
+    "pearson_r": 0.5928458645239141,
+    "pearson_home": 0.580301299015661,
+    "pearson_away": 0.5967440348488677,
+    "by_shots_on_target": [
+      {
+        "shots_on_target": 0,
+        "count": 44,
+        "mean": 0.022727272727272728,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "shots_on_target": 1,
+        "count": 146,
+        "mean": 0.3767123287671233,
+        "min": 0,
+        "max": 2
+      },
+      {
+        "shots_on_target": 2,
+        "count": 266,
+        "mean": 0.706766917293233,
+        "min": 0,
+        "max": 3
+      },
+      {
+        "shots_on_target": 3,
+        "count": 400,
+        "mean": 1.085,
+        "min": 0,
+        "max": 3
+      },
+      {
+        "shots_on_target": 4,
+        "count": 390,
+        "mean": 1.317948717948718,
+        "min": 0,
+        "max": 5
+      },
+      {
+        "shots_on_target": 5,
+        "count": 323,
+        "mean": 1.6253869969040247,
+        "min": 0,
+        "max": 5
+      },
+      {
+        "shots_on_target": 6,
+        "count": 270,
+        "mean": 1.9259259259259258,
+        "min": 0,
+        "max": 5
+      },
+      {
+        "shots_on_target": 7,
+        "count": 174,
+        "mean": 2.32183908045977,
+        "min": 0,
+        "max": 5
+      },
+      {
+        "shots_on_target": 8,
+        "count": 111,
+        "mean": 2.5225225225225225,
+        "min": 0,
+        "max": 6
+      },
+      {
+        "shots_on_target": 9,
+        "count": 59,
+        "mean": 2.9322033898305087,
+        "min": 0,
+        "max": 7
+      },
+      {
+        "shots_on_target": 10,
+        "count": 48,
+        "mean": 2.9791666666666665,
+        "min": 0,
+        "max": 6
+      },
+      {
+        "shots_on_target": 11,
+        "count": 19,
+        "mean": 2.473684210526316,
+        "min": 1,
+        "max": 5
+      },
+      {
+        "shots_on_target": 12,
+        "count": 12,
+        "mean": 4.0,
+        "min": 2,
+        "max": 6
+      },
+      {
+        "shots_on_target": 13,
+        "count": 11,
+        "mean": 4.090909090909091,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "shots_on_target": 14,
+        "count": 2,
+        "mean": 3.5,
+        "min": 2,
+        "max": 5
+      },
+      {
+        "shots_on_target": 15,
+        "count": 4,
+        "mean": 4.5,
+        "min": 3,
+        "max": 8
+      },
+      {
+        "shots_on_target": 16,
+        "count": 1,
+        "mean": 4.0,
+        "min": 4,
+        "max": 4
+      }
+    ],
+    "unique_pairs": 79,
+    "at_five_sot_goal_counts": {
+      "0": 47,
+      "1": 108,
+      "2": 101,
+      "3": 55,
+      "4": 10,
+      "5": 2
+    }
+  },
+  "audit": [
+    {
+      "season": "2023-24",
+      "rows": 380,
+      "missing": 0,
+      "duplicate": 0,
+      "invalid_dates": 0,
+      "non_epl_rows": 0,
+      "invalid_counts": 0,
+      "result_mismatch": 0,
+      "sot_gt_shots": 0,
+      "goals_gt_sot": 3
+    },
+    {
+      "season": "2024-25",
+      "rows": 380,
+      "missing": 0,
+      "duplicate": 0,
+      "invalid_dates": 0,
+      "non_epl_rows": 0,
+      "invalid_counts": 0,
+      "result_mismatch": 0,
+      "sot_gt_shots": 0,
+      "goals_gt_sot": 2
+    },
+    {
+      "season": "2025-26",
+      "rows": 380,
+      "missing": 0,
+      "duplicate": 0,
+      "invalid_dates": 0,
+      "non_epl_rows": 0,
+      "invalid_counts": 0,
+      "result_mismatch": 0,
+      "sot_gt_shots": 0,
+      "goals_gt_sot": 2
+    }
+  ],
+  "figures": {
+    "home_away": "figures/01_home_away_win_rates.png",
+    "shots_on_target": "figures/02_shots_on_target_and_goals.png"
+  }
+}
